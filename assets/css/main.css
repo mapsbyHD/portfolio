@@ -2213,11 +2213,14 @@ input, select, textarea {
 	ul.labeled-icons {
 		list-style: none;
 		padding: 0;
+		overflow:hidden;
+		text-align: center;
 	}
 
 		ul.labeled-icons li {
 			line-height: 1.75em;
-			margin: 1.5em 0 0 0;
+			margin: 0 1.5em 0 0;
+			float:left;
 			padding-left: 2.25em;
 			position: relative;
 		}
@@ -2602,9 +2605,9 @@ input, select, textarea {
 		left: 0;
 		padding: 8em 4em;
 		position: fixed;
-		text-align: right;
+		text-align: left;
 		top: 0;
-		width: 35%;
+		width: 30%;
 	}
 
 		#header > * {
@@ -2640,7 +2643,7 @@ input, select, textarea {
 
 		#header .image.avatar {
 			margin: 0 0 1em 0;
-			width: 6.25em;
+			width: 10em;
 		}
 
 /* Footer */
@@ -2682,10 +2685,10 @@ input, select, textarea {
 /* Main */
 
 	#main {
-		margin-left: 35%;
-		max-width: 54em;
+		margin-left: 30%;
+		max-width: 68em;
 		padding: 8em 4em 4em 4em;
-		width: calc(100% - 35%);
+		width: calc(100% - 30%);
 	}
 
 		#main > section {
